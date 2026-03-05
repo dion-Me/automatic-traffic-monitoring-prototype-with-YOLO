@@ -1,0 +1,1 @@
+This folder contains result from earlier experiments using custom trained YOLO model. These helped explore other use cases of the object detection

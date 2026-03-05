@@ -1,0 +1,37 @@
+<svg width="900" height="200" xmlns="http://www.w3.org/2000/svg" font-family="Arial">
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="black"></path>
+    </marker>
+  </defs>
+
+  <!-- Boxes -->
+  <rect x="20" y="70" width="130" height="50" fill="#E8F0FE" stroke="#333"></rect>
+  <text x="85" y="100" text-anchor="middle">Video Input</text>
+
+  <rect x="170" y="70" width="150" height="50" fill="#E8F0FE" stroke="#333"></rect>
+  <text x="245" y="100" text-anchor="middle">YOLO Detection</text>
+
+  <rect x="350" y="70" width="150" height="50" fill="#E8F0FE" stroke="#333"></rect>
+  <text x="425" y="100" text-anchor="middle">Object Tracking</text>
+
+  <rect x="530" y="70" width="170" height="50" fill="#E8F0FE" stroke="#333"></rect>
+  <text x="615" y="100" text-anchor="middle">Line Crossing Logic</text>
+
+  <rect x="730" y="40" width="150" height="50" fill="#E6FFE6" stroke="#333"></rect>
+  <text x="805" y="70" text-anchor="middle">Event Logging</text>
+  <text x="805" y="85" text-anchor="middle">(CSV)</text>
+
+  <rect x="730" y="110" width="150" height="50" fill="#FFF3CD" stroke="#333"></rect>
+  <text x="805" y="140" text-anchor="middle">Annotated Video</text>
+
+  <!-- Arrows -->
+  <line x1="150" y1="95" x2="170" y2="95" stroke="black" marker-end="url(#arrow)"></line>
+  <line x1="320" y1="95" x2="350" y2="95" stroke="black" marker-end="url(#arrow)"></line>
+  <line x1="500" y1="95" x2="530" y2="95" stroke="black" marker-end="url(#arrow)"></line>
+
+  <line x1="700" y1="85" x2="730" y2="65" stroke="black" marker-end="url(#arrow)"></line>
+  <line x1="700" y1="105" x2="730" y2="135" stroke="black" marker-end="url(#arrow)"></line>
+
+</svg>
